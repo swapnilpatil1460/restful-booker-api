@@ -16,8 +16,10 @@ public class Token_generator {
 		
 		Token= given()
 			.baseUri("https://restful-booker.herokuapp.com")
+			.auth().basic("admin", "password123")
 			.contentType(ContentType.JSON)
-			.body("{\"username\":\"admin\",\"password\":\"password123\"}")
+			
+			//.body("{\"username\":\"admin\",\"password\":\"password123\"}")
 		.when()
 			.post("/auth")
 		.then()

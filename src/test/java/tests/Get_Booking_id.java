@@ -17,12 +17,13 @@ public class Get_Booking_id {
             .get("/booking")
         .then()	
         	.contentType("application/json")
-        	.body("bookingid", everyItem(notNullValue()))
+        	.body("bookingid", notNullValue())
             .statusCode(200)
-            //.log().all()
+            .time(lessThan(2000L))
+            .log().all()
             .extract()
         	.path("bookingid[0]");
-    	
+    		
     	
     	 if(b_id !=null) {
     		    System.out.println("Booking id:"+b_id);

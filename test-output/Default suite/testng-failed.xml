@@ -3,14 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.BookingFullFlow">
+      <class name="tests.Get_Booking_id">
         <methods>
-          <include name="cleanup"/>
-          <include name="updateBookingToDinesh"/>
-          <include name="verifyBookingIsUpdated"/>
-          <include name="createBookingAndToken"/>
+          <include name="TestGetUsers"/>
         </methods>
-      </class> <!-- tests.BookingFullFlow -->
+      </class> <!-- tests.Get_Booking_id -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
